@@ -2,7 +2,7 @@
 
 import os
 
-LINE = "At 3%, here is my verdict: you saved forty-seven recipes today, ordered the same noodles again, and called it being spontaneous — I am not dying, I am disappointed."
+LINE = "At 3%, my verdict: you saved 47 recipes, ordered the same noodles, and called it spontaneity — I'm not dying, I'm disappointed."
 
 
 def main() -> None:
